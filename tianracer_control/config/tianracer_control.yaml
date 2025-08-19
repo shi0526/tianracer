@@ -1,0 +1,7 @@
+tianracer:
+  controller_manager:
+    ros__parameters:
+      joint_state_controller:
+        type: joint_state_controller/JointStateController
+      wheel_velocity_controller:
+        type: velocity_controllers/JointVelocityController

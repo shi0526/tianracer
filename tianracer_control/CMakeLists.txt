@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.0.2)
+project(tianracer_control)
+find_package(catkin REQUIRED COMPONENTS roscpp controller_manager ros_control)
+catkin_package()
+include_directories(${catkin_INCLUDE_DIRS})

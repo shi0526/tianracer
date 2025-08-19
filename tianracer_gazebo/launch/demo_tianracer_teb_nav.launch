@@ -1,4 +1,7 @@
 <launch>
+<!-- 手动添加：定义 prefix 参数并加载 URDF -->
+<arg name="prefix" default="tianracer_" />
+<param name="robot_description" command="$(find xacro)/xacro '$(find tianracer_description)/urdf/tianracer_compact.urdf.xacro' prefix:=$(arg prefix)" />
     <!-- Config map file -->
     <arg name="world" default="tianracer_racetrack" />
     <arg name="robot_name" default="$(optenv TIANRACER_NAME /)" doc="robot name [tianracer_No1, tianracer_No2, tianracer_No3, ...]"/>
